@@ -1,0 +1,27 @@
+# Dependencies
+node_modules
+
+# Environment files (contain sensitive login tokens)
+.env
+.env2
+
+# WeChat login session
+wechat-ollama-bot.memory-card.json
+
+# Build output
+dist/
+
+# Runtime data
+*.db
+*.db-journal
+
+# Backups
+data/backups/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
